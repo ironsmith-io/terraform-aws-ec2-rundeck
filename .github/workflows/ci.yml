@@ -120,7 +120,7 @@ jobs:
           go vet ./...
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2 # keep in sync with local `golangci-lint version`
           working-directory: test
